@@ -1,6 +1,6 @@
 // Tuloy Po Kayo guest list — talks to the Google Sheet through its Apps Script web app.
 // Paste the web app URL (ends in /exec) between the quotes:
-const API = 'PASTE_WEB_APP_URL_HERE';
+const API = 'https://script.google.com/macros/s/AKfycbxLbemEL0nvNnoSbU4avH14qQFZmOx5TB3lgGvZO_oi5uG2rEeBRxARBBW6YyeOe_zwrg/exec';
 
 (() => {
 const $ = id => document.getElementById(id);
